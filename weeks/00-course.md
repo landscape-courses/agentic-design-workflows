@@ -28,7 +28,15 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
   Glossary holds meanings. Week 1 defines repository, Git, commit, push and tag and links to it.
 - The ideas of the prompting video (youtube.com/watch?v=Jz4QT0vH-MU) go into the weeks they belong to,
   with the video as a reference link and no section of its own.
+- Reference example of a designer building their own tool (2026-12-02): Bradley Cantrell's GitHub,
+  github.com/bradcantrell, and its lead repo github.com/bradcantrell/sediment-interface. A browser
+  sediment-flow sandbox that exports a runnable OpenFOAM case, built with a coding agent over
+  Oct–Nov 2026; one shared interface runs sibling river, coast, tidal and flume models. Its
+  `AGENTS.md` is a model standards file (layers, hooks, "a check must be shown to fail"). Fits
+  Part II (`build-your-tool.html`) and the Standards and Checking weeks.
 
 ## To build
+- Link the Cantrell reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
+  Standards the Agent Follows page.
 - A school-submission PDF of the syllabus, when asked for: `_tools/docx/syllabus_to_docx.py` in the
   local `landscape-courses` folder is set up for LAAR 61400 and needs this course's `COURSE` block.
