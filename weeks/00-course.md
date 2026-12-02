@@ -29,14 +29,16 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
 - The ideas of the prompting video (youtube.com/watch?v=Jz4QT0vH-MU) go into the weeks they belong to,
   with the video as a reference link and no section of its own.
 - Reference example of a designer building their own tool (2026-12-02): Bradley Cantrell's GitHub,
-  github.com/bradcantrell, and its lead repo github.com/bradcantrell/sediment-interface. A browser
-  sediment-flow sandbox that exports a runnable OpenFOAM case, built with a coding agent over
-  Oct–Nov 2026; one shared interface runs sibling river, coast, tidal and flume models. Its
-  `AGENTS.md` is a model standards file (layers, hooks, "a check must be shown to fail"). Fits
-  Part II (`build-your-tool.html`) and the Standards and Checking weeks.
+  github.com/bradcantrell, and its lead repo github.com/bradcantrell/flume-interface. A lab flume in
+  section in the browser: draw solids, porous rock, plants and sediment, run a river or wave flume on
+  the GPU (WebGPU), export a 2D OpenFOAM case. Built with a coding agent in one week (Nov 24–30,
+  2026, 48 commits, in named stages), with a README table checking it against textbook hydraulics
+  and OpenFOAM. Its `AGENTS.md` is a short standards file. Siblings on the same interface:
+  sediment-interface (river), coastal, tidal, watershed. Fits Part II (`build-your-tool.html`) and
+  the Standards and Checking weeks.
 
 ## To build
-- Link the Cantrell reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
+- Link the Cantrell flume-interface reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
   Standards the Agent Follows page.
 - A school-submission PDF of the syllabus, when asked for: `_tools/docx/syllabus_to_docx.py` in the
   local `landscape-courses` folder is set up for LAAR 61400 and needs this course's `COURSE` block.
