@@ -29,12 +29,13 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
 - The ideas of the prompting video (youtube.com/watch?v=Jz4QT0vH-MU) go into the weeks they belong to,
   with the video as a reference link and no section of its own.
 - Reference example of a designer building their own tool (2026-12-02): Bradley Cantrell's GitHub,
-  github.com/bradcantrell, and its lead repo github.com/bradcantrell/flume-interface. A lab flume in
+  github.com/bradcantrell, and two of its repos. Lead: github.com/bradcantrell/flume-interface, a lab flume in
   section in the browser: draw solids, porous rock, plants and sediment, run a river or wave flume on
   the GPU (WebGPU), export a 2D OpenFOAM case. Built with a coding agent in one week (Nov 24–30,
   2026, 48 commits, in named stages), with a README table checking it against textbook hydraulics
-  and OpenFOAM. Its `AGENTS.md` is a short standards file. Siblings on the same interface:
-  sediment-interface (river), coastal, tidal, watershed. Fits Part II (`build-your-tool.html`) and
+  and OpenFOAM. Its `AGENTS.md` is a short standards file. Second: github.com/bradcantrell/sediment-interface,
+  the river sandbox the family grew from (Oct–Nov 2026), whose long `AGENTS.md` shows the checking rules
+  ("a check must be shown to fail") and the shared-interface split. Fits Part II (`build-your-tool.html`) and
   the Standards and Checking weeks.
 
 ## To build
