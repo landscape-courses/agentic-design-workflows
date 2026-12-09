@@ -52,6 +52,10 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
 - A Precedents page joins the nav's Reference section, one entry per designer who builds tools with
   an agent (who, what they built, the repo to read and what to look at in it). It opens with
   Cantrell and Liu and grows through the semester.
+- A Gallery page in the nav shows one card per student: their site, their repo and a short
+  description of the tool (2026-12-08). Claude builds it from the students' repos: once a week,
+  during the `week-NN` tag check, Claude reads each repo on a roster list, rewrites the cards and
+  pushes the page. The roster of repos lives in the gitignored `_prep/`.
 
 ## To build
 - Link the Cantrell flume-interface reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
@@ -59,5 +63,7 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
 - `reference/precedents.html` with the Cantrell and GenEnv entries, added to the Reference nav on
   every page, and linked from `workshops/build-your-tool.html`; the GenEnv entry includes the ARCH 540
   class gallery.
+- `gallery.html` in the nav, with its card layout ready for the first roster; the weekly refresh
+  starts once students have repos.
 - A school-submission PDF of the syllabus, when asked for: `_tools/docx/syllabus_to_docx.py` in the
   local `landscape-courses` folder is set up for LAAR 61400 and needs this course's `COURSE` block.
