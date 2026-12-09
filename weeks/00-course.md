@@ -37,9 +37,20 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
   the river sandbox the family grew from (Oct–Nov 2026), whose long `AGENTS.md` shows the checking rules
   ("a check must be shown to fail") and the shared-interface split. Fits Part II (`build-your-tool.html`) and
   the Standards and Checking weeks.
+- Second reference of a designer building with an agent (2026-12-08): Xun Liu's Generative
+  Environments Lab at UBC SALA, genenv.ai, source at github.com/GenEnv/genenv-site. The site itself
+  was made in Claude design, exported as static HTML and kept up by hand-and-agent edits on GitHub
+  Pages, with its README as the working log; this is the same path students take with their own
+  site. Its project pages front the lab's tools (Landscape Agent, Grasshopper MCP, Digital Thermal
+  Sandbox, ArchSim, Generative Planting).
+- A Precedents page joins the nav's Reference section, one entry per designer who builds tools with
+  an agent (who, what they built, the repo to read and what to look at in it). It opens with
+  Cantrell and Liu and grows through the semester.
 
 ## To build
 - Link the Cantrell flume-interface reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
   Standards the Agent Follows page.
+- `reference/precedents.html` with the Cantrell and GenEnv entries, added to the Reference nav on
+  every page, and linked from `workshops/build-your-tool.html`.
 - A school-submission PDF of the syllabus, when asked for: `_tools/docx/syllabus_to_docx.py` in the
   local `landscape-courses` folder is set up for LAAR 61400 and needs this course's `COURSE` block.
