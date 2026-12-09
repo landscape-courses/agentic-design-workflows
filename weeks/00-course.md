@@ -55,7 +55,8 @@ Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
 - A Gallery page in the nav shows one card per student: their site, their repo and a short
   description of the tool (2026-12-08). Claude builds it from the students' repos: once a week,
   during the `week-NN` tag check, Claude reads each repo on a roster list, rewrites the cards and
-  pushes the page. The roster of repos lives in the gitignored `_prep/`.
+  pushes the page. The roster of repos lives in the gitignored `_prep/`. Cards show the project
+  title and links only, without student names.
 
 ## To build
 - Link the Cantrell flume-interface reference in `workshops/build-your-tool.html`, and cite its `AGENTS.md` on the
