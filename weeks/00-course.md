@@ -1,10 +1,10 @@
 # Course: Agentic Design Workflows
 
-Pre-semester prep for Spring 2027. Sections as in `CLAUDE.md`, "How prep works".
+Pre-semester prep for Spring 2027. Sections as in `AGENTS.md`, "How prep works".
 
 ## Open
 - Meeting day, time and room, and the first-class date: pending the Spring 2027 calendar. Once set,
-  they go into `index.html` (Attendance, Weekly Schedule dates) and the first-class date into `CLAUDE.md`.
+  they go into `index.html` (Attendance, Weekly Schedule dates) and the first-class date into `AGENTS.md`.
 - The grade scale is LAAR 61400's graduate scale, without D grades, while 4th and 5th-year BArch
   students may enroll. Kept as LAAR 61400 has it; raise with the department if it matters.
 - The course has no card on `zihao-site/teaching/index.html`; add one when it is confirmed in the catalog.
