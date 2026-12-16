@@ -72,7 +72,7 @@
     <div class="wf-index">WEEK 04</div>
     <div class="wf-header-text">
       <div class="wf-title">Standards the Agent Follows</div>
-      <div class="wf-subtitle">The agent loop &middot; a design system Claude follows &middot; CLAUDE.md audited</div>
+      <div class="wf-subtitle">The agent loop &middot; a design system Claude follows &middot; AGENTS.md audited</div>
     </div>
   </div>
 
@@ -91,27 +91,27 @@
     <ul>
       <li>The agent loop</li>
       <li>A design system written as rules</li>
-      <li>Auditing CLAUDE.md</li>
+      <li>Auditing AGENTS.md</li>
     </ul>
   </div>
 
   <!-- Assignment -->
   <div class="wf-outcome">
-    <strong>Assignment</strong><span>Your site&rsquo;s design system written into the folder and CLAUDE.md audited, tagged <code>week-04</code>.</span>
+    <strong>Assignment</strong><span>Your site&rsquo;s design system written into the folder and AGENTS.md audited, tagged <code>week-04</code>.</span>
   </div>
 
   <!-- Pipeline strip -->
   <div class="wf-pipeline">
     <div class="wf-pipe-step"><div class="wf-pipe-node">Spec</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node">design-system.md</div><div class="wf-pipe-arrow">&rarr;</div></div>
-    <div class="wf-pipe-step"><div class="wf-pipe-node">CLAUDE.md</div><div class="wf-pipe-arrow">&rarr;</div></div>
+    <div class="wf-pipe-step"><div class="wf-pipe-node">AGENTS.md</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node">Audit</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node wf-pipe-tool">New session</div></div>
   </div>
 
   <!-- Intro -->
   <div style="background:var(--gray-100); border-radius:4px; padding:16px 18px; margin-bottom:28px;">
-    <div class="wf-step-desc">An agent reads, acts, checks the result and goes again. What it reads at the start decides what it does. Today you write the standards your site follows and clean CLAUDE.md so the two never disagree.</div>
+    <div class="wf-step-desc">An agent reads, acts, checks the result and goes again. What it reads at the start decides what it does. Today you write the standards your site follows and clean AGENTS.md so the two never disagree.</div>
   </div>
 
   <!-- Steps -->
@@ -151,12 +151,12 @@ variables instead of raw values.</pre>
     <div class="wf-step wf-full">
       <div class="wf-step-head">
         <span class="wf-step-num">02</span>
-        <span class="wf-step-label">Point CLAUDE.md to It</span>
+        <span class="wf-step-label">Point AGENTS.md to It</span>
       </div>
       <div class="wf-step-body">
         <div class="ws-code">
           <span class="ws-code__label">prompt to Claude</span>
-          <pre>In CLAUDE.md, replace any type, grid or color values with one line:
+          <pre>In AGENTS.md, replace any type, grid or color values with one line:
 every page follows design-system.md. The values live only there.</pre>
         </div>
         <ul class="wf-tips">
@@ -168,13 +168,13 @@ every page follows design-system.md. The values live only there.</pre>
     <div class="wf-step wf-full">
       <div class="wf-step-head">
         <span class="wf-step-num">03</span>
-        <span class="wf-step-label">Audit CLAUDE.md</span>
+        <span class="wf-step-label">Audit AGENTS.md</span>
       </div>
       <div class="wf-step-body">
         <div class="wf-step-desc">Four weeks of sessions have each added a line. Paste:</div>
         <div class="ws-code">
           <span class="ws-code__label">prompt to Claude</span>
-          <pre>Audit CLAUDE.md. List every line that is stated twice, out of date,
+          <pre>Audit AGENTS.md. List every line that is stated twice, out of date,
 something you could learn by reading the files, or phrased as what
 not to do. For each, propose a cut or a rewrite. Apply nothing until
 I approve.</pre>

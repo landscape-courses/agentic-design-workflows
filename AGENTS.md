@@ -43,6 +43,8 @@ so every session starts from the files.
 `tasks/` holds work orders that belong to no week.
 
 ## Repo rules
+- The context file taught on every page is `AGENTS.md`. How it relates to `CLAUDE.md` is explained once, in step 02 of
+  `workshops/folders-and-claude.html`; other pages link there.
 - Push straight to `main`; the repo has a sole owner.
 - Every internal path starts with `/agentic-design-workflows/`, the Pages subpath.
 - The repo is self-contained: CSS, JS, deck system and images are copied in. Links to

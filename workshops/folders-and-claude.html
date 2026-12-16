@@ -73,7 +73,7 @@
     <div class="wf-index">WEEK 02</div>
     <div class="wf-header-text">
       <div class="wf-title">Context through Folders</div>
-      <div class="wf-subtitle">A folder Claude can read &middot; CLAUDE.md &middot; a tasks folder &middot; a bio page, live</div>
+      <div class="wf-subtitle">A folder Claude can read &middot; AGENTS.md &middot; a tasks folder &middot; a bio page, live</div>
     </div>
   </div>
 
@@ -90,20 +90,20 @@
     <strong>Learning Objectives</strong>
     <p>In this session you will learn:</p>
     <ul>
-      <li>Context management through folders, CLAUDE.md and tasks</li>
+      <li>Context management through folders, AGENTS.md and tasks</li>
       <li>How to publish with GitHub Pages</li>
     </ul>
   </div>
 
   <!-- Assignment -->
   <div class="wf-outcome">
-    <strong>Assignment</strong><span>A one-page bio site, live on GitHub Pages and tagged <code>week-02</code>, built by a fresh Claude session from your CLAUDE.md and a task file.</span>
+    <strong>Assignment</strong><span>A one-page bio site, live on GitHub Pages and tagged <code>week-02</code>, built by a fresh Claude session from your AGENTS.md and a task file.</span>
   </div>
 
   <!-- Pipeline strip -->
   <div class="wf-pipeline">
     <div class="wf-pipe-step"><div class="wf-pipe-node">_source</div><div class="wf-pipe-arrow">&rarr;</div></div>
-    <div class="wf-pipe-step"><div class="wf-pipe-node">CLAUDE.md</div><div class="wf-pipe-arrow">&rarr;</div></div>
+    <div class="wf-pipe-step"><div class="wf-pipe-node">AGENTS.md</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node">tasks/</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node wf-pipe-tool">New session</div><div class="wf-pipe-arrow">&rarr;</div></div>
     <div class="wf-pipe-step"><div class="wf-pipe-node">Pages</div></div>
@@ -149,16 +149,16 @@
     <div class="wf-step wf-full">
       <div class="wf-step-head">
         <span class="wf-step-num">02</span>
-        <span class="wf-step-label">Let Claude Write CLAUDE.md</span>
+        <span class="wf-step-label">Let Claude Write AGENTS.md</span>
       </div>
       <div class="wf-step-body">
-        <div class="wf-step-desc">Every Claude session starts blank. Last week&rsquo;s conversation is gone; the files in the folder stay. So anything Claude should know next time goes into a file it reads at the start of every session: <code>CLAUDE.md</code>, at the root of the folder.</div>
+        <div class="wf-step-desc">Every Claude session starts blank. Last week&rsquo;s conversation is gone; the files in the folder stay. So anything Claude should know next time goes into a file it reads at the start of every session: <code>AGENTS.md</code>, at the root of the folder.</div>
         <div class="wf-step-desc">You talk, Claude writes it. Open the folder in the Code tab of Claude desktop and paste:</div>
         <div class="ws-code">
           <span class="ws-code__label">prompt to Claude</span>
           <pre>Interview me about this website, one question at a time: who I am,
 what the site is for, which pages it needs, and how this folder is
-organized. Then write a CLAUDE.md at the root of this folder. Keep it
+organized. Then write an AGENTS.md at the root of this folder. Keep it
 under 40 lines and show it to me before you build anything. Keep
 _source out of Git; it holds originals.</pre>
         </div>
@@ -168,7 +168,9 @@ _source out of Git; it holds originals.</pre>
           <span>Close the session and open a new one in the same folder. Ask: <em>&ldquo;What is this project, and how is it organized?&rdquo;</em> If the answer is wrong, fix the file, then ask again.</span>
         </div>
         <ul class="wf-tips">
-          <li>CLAUDE.md holds what Claude cannot work out by reading the files: what the site is for, the folder map, rules you have decided.</li>
+          <li>AGENTS.md holds what Claude cannot work out by reading the files: what the site is for, the folder map, rules you have decided.</li>
+          <li><strong>AGENTS.md or CLAUDE.md?</strong> Same job, two names. <code>AGENTS.md</code> is the shared name that Claude, Codex and other agents read, so your folder works with any of them. <code>CLAUDE.md</code> is Claude&rsquo;s own, older name. This course uses AGENTS.md.</li>
+          <li><strong>Keep one of the two.</strong> Claude Code reads AGENTS.md on its own from version 2.1.277, so update the desktop app first. If a CLAUDE.md sits in the same folder or a folder above, Claude reads that and skips AGENTS.md. For an existing project, rename CLAUDE.md to AGENTS.md.</li>
         </ul>
       </div>
     </div>
@@ -185,7 +187,7 @@ _source out of Git; it holds originals.</pre>
           <pre>Make a tasks folder. Add a file tasks/01-bio-page.md describing one
 task: a single index.html page with my name, my bio, and the image
 from _source if there is one. Plain HTML and CSS in one file. Then add a line to
-CLAUDE.md saying that open tasks live in tasks/ and finished ones move
+AGENTS.md saying that open tasks live in tasks/ and finished ones move
 to tasks/done/.</pre>
         </div>
         <div class="wf-step-desc">Open the task file and read it. Add anything you care about: a font you like, a site you admire, a color to avoid.</div>
@@ -208,14 +210,14 @@ to tasks/done/.</pre>
           <pre>Do the first open task in tasks/, open a preview, and move it to
 tasks/done/ when I approve it.</pre>
         </div>
-        <div class="wf-step-desc">Claude reads CLAUDE.md on its own at the start of every session, so the prompt only names the task.</div>
+        <div class="wf-step-desc">Claude reads AGENTS.md on its own at the start of every session, so the prompt only names the task.</div>
         <div class="wf-step-desc">Look at the preview and correct it in plain words: a bigger name, a quieter color, more space around the image.</div>
         <div class="ws-predict">
           <strong>Before you approve</strong>
-          <span>Did Claude follow CLAUDE.md and the task file, or only what you said in the chat? Look for one detail from the task file in the page.</span>
+          <span>Did Claude follow AGENTS.md and the task file, or only what you said in the chat? Look for one detail from the task file in the page.</span>
         </div>
         <ul class="wf-tips">
-          <li>Corrected the same thing twice? Ask: <em>&ldquo;Add that to CLAUDE.md.&rdquo;</em> The next session reads the file, so the file is where a decision lasts.</li>
+          <li>Corrected the same thing twice? Ask: <em>&ldquo;Add that to AGENTS.md.&rdquo;</em> The next session reads the file, so the file is where a decision lasts.</li>
         </ul>
       </div>
     </div>
@@ -231,7 +233,7 @@ tasks/done/ when I approve it.</pre>
           <span class="ws-code__label">prompt to Claude</span>
           <pre>Commit everything except _source and push it.</pre>
         </div>
-        <div class="wf-step-desc">Open <code>github.com/username/username.github.io</code> and check that <code>index.html</code> and <code>CLAUDE.md</code> are there, and <code>_source</code> is not.</div>
+        <div class="wf-step-desc">Open <code>github.com/username/username.github.io</code> and check that <code>index.html</code> and <code>AGENTS.md</code> are there, and <code>_source</code> is not.</div>
         <ul class="wf-tips">
           <li>A public repository shows every file in it. Keep anything private out of the folder, or in <code>_source</code>, which Git now skips.</li>
         </ul>
@@ -277,11 +279,11 @@ tasks/done/ when I approve it.</pre>
 
     <div class="wf-step wf-full wf-nocheck">
       <div class="wf-step-body">
-        <div class="wf-step-desc">CLAUDE.md is the memory you write. Claude also keeps one of its own: when you correct it, it may save a note for future sessions. This is on by default. Type <code>/memory</code> to open it.</div>
+        <div class="wf-step-desc">AGENTS.md is the memory you write. Claude also keeps one of its own: when you correct it, it may save a note for future sessions. This is on by default. Type <code>/memory</code> to open it.</div>
         <ul class="wf-tips">
           <li><strong>Read it.</strong> Each note is a short file. Delete any that are wrong.</li>
-          <li><strong>Move project rules into CLAUDE.md.</strong> A rule about this site belongs in the folder, where it is pushed with the site and you can see it.</li>
-          <li><strong>Keep CLAUDE.md a map.</strong> Short, pointing to other files, each fact in one place. Two copies of a fact will one day disagree, and Claude will pick the wrong one.</li>
+          <li><strong>Move project rules into AGENTS.md.</strong> A rule about this site belongs in the folder, where it is pushed with the site and you can see it.</li>
+          <li><strong>Keep AGENTS.md a map.</strong> Short, pointing to other files, each fact in one place. Two copies of a fact will one day disagree, and Claude will pick the wrong one.</li>
         </ul>
         <div class="wf-step-desc">More facts like these are on <a href="/agentic-design-workflows/reference/claude-code-101.html">Claude Code 101</a>.</div>
       </div>
