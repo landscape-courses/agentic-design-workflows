@@ -86,6 +86,7 @@
     <ul>
       <li>Managing your own software project</li>
       <li>Directing agents with everything from Part I</li>
+      <li>Deciding whether a tool needs AI inside, and who pays for it</li>
     </ul>
   </div>
 
@@ -101,6 +102,26 @@
     <div class="wf-step wf-full wf-nocheck">
       <div class="wf-step-body">
         <div class="wf-step-desc">Week 8 opens with two examples of what a tool can be, built live by an agent.<ul class="wf-tips"><li><strong>A small Grasshopper plugin.</strong> Claude writes a Python script for a Grasshopper component from a plain description; we run it on a real file and read what came back.</li><li><strong>MCP.</strong> A connector that lets Claude talk to another program, such as Rhino, Figma or a database. What it is, when your tool needs one, and how to add one.</li></ul>Then you pick your tool and start its repository.</div>
+      </div>
+    </div>
+
+    <div class="wf-session"><span class="wf-session-num">DISCUSSION</span><span class="wf-session-label">Does Your Tool Need AI Inside?</span><span class="wf-session-rule"></span></div>
+
+    <div class="wf-step wf-full wf-nocheck">
+      <div class="wf-step-body">
+        <div class="wf-step-desc">An agent builds your tool. Whether the finished tool also calls an AI model each time someone uses it is a separate decision, and it is yours. Answer it in your proposal in one or two sentences: what would the model do that ordinary code cannot?<ul class="wf-tips"><li><strong>Ordinary code</strong> suits geometry, dimensions, zoning rules and simulation. It costs nothing to run and gives the same answer every time.</li><li><strong>A model</strong> suits reading messy text or images, taking a request in plain language, and drafting words. Each use costs money, and its answers need checking.</li></ul>Both answers are good ones, and the grade does not depend on which you choose.</div>
+      </div>
+    </div>
+
+    <div class="wf-step wf-full wf-nocheck">
+      <div class="wf-step-body">
+        <div class="wf-step-desc"><strong>If it does, who pays?</strong> A tool reaches a model through an <a href="/agentic-design-workflows/reference/glossary.html">API</a>, which is billed by use and separately from your Claude subscription. Pick one way to handle it. The examples are final projects from ARCH 540 at UBC.<ul class="wf-tips"><li><strong>Run it ahead of time.</strong> Generate the AI results once, save them with the tool, and visitors cost nothing. Example: <a href="https://genenv.github.io/arch540-2026-projects/final/#just-enough" target="_blank" rel="noopener">Just Enough</a>.</li><li><strong>Publish a demo.</strong> The public page answers a few set questions from saved replies, and live answers run only where you have set up a key. Example: <a href="https://genenv.github.io/arch540-2026-projects/final/#room-in-the-record" target="_blank" rel="noopener">Room in the Record</a>.</li><li><strong>Visitors bring their own key.</strong> Each person pastes a key and pays for their own use. Examples: <a href="https://genenv.github.io/arch540-2026-projects/final/#npc" target="_blank" rel="noopener">NPC</a> and <a href="https://genenv.github.io/arch540-2026-projects/final/#first-read" target="_blank" rel="noopener">First Read</a>.</li><li><strong>Keep it on your computer.</strong> The tool reads your key locally, and only you use the AI part. Example: <a href="https://genenv.github.io/arch540-2026-projects/final/#behavior-sim" target="_blank" rel="noopener">Behaviour-Sim</a>.</li><li><strong>Put a small server in between.</strong> It holds your key and limits the questions per day. This takes the most setup. Example: <a href="https://genenv.github.io/arch540-2026-projects/final/#pocket-charrette" target="_blank" rel="noopener">Pocket Charrette</a>.</li></ul></div>
+      </div>
+    </div>
+
+    <div class="wf-step wf-full wf-nocheck">
+      <div class="wf-step-body">
+        <div class="wf-step-desc"><strong>Three rules for a tool that calls a model.</strong><ul class="wf-tips"><li><strong>Keep the key out of the repository and the web page.</strong> Both are public, and anyone who finds the key can spend your money. Ask Claude to check before you push.</li><li><strong>Set a spending limit</strong> on the key before anyone else uses the tool.</li><li><strong>Make the public page work without your key,</strong> with saved examples or the visitor&rsquo;s own key, so it still opens after the semester ends.</li></ul></div>
       </div>
     </div>
 
