@@ -43,12 +43,12 @@ Pre-semester prep for Spring 2027. Sections as in `AGENTS.md`, "How prep works".
   Pages, with its README as the working log; this is the same path students take with their own
   site. Its project pages front the lab's tools (Landscape Agent, Grasshopper MCP, Digital Thermal
   Sandbox, ArchSim, Generative Planting).
-- The GenEnv entry also carries Liu's ARCH 540 class gallery (2026-12-08),
-  genenv.github.io/arch540-2026-projects, repo GenEnv/arch540-2026-projects: one page showing each
-  student's tool (repo, live app, video, notes) from the mid-review and the fifteen tools of a
-  Vancouver Regulation Toolkit assignment, read live from a submissions sheet students edit
-  themselves, with public comments. It shows Part II's outcome, a class of designers each shipping a
-  tool, and is a model for this course's own end-of-term gallery.
+- The GenEnv entry also carries Liu's ARCH 540 final projects page (2026-12-17),
+  genenv.github.io/arch540-2026-projects/final/, repo GenEnv/arch540-2026-projects: 14 projects from
+  the December 10, 2026 final review, each with a screenshot, a short description and, for most, a
+  presentation page, the live tool and the repo. It is the course's reference for the Week 14
+  final, a class of designers each shipping a tool, and the model for this course's Gallery, since
+  it is a static page read from one data file (`data/final.json`).
 - A Precedents page joins the nav's Reference section, one entry per designer who builds tools with
   an agent (who, what they built, the repo to read and what to look at in it). It opens with
   Cantrell and Liu and grows through the semester.
@@ -63,7 +63,7 @@ Pre-semester prep for Spring 2027. Sections as in `AGENTS.md`, "How prep works".
   Standards the Agent Follows page.
 - `reference/precedents.html` with the Cantrell and GenEnv entries, added to the Reference nav on
   every page, and linked from `workshops/build-your-tool.html`; the GenEnv entry includes the ARCH 540
-  class gallery.
+  final projects page, which `build-your-tool.html` also links as the example for the Week 14 final.
 - `gallery.html` in the nav, with its card layout ready for the first roster; the weekly refresh
   starts once students have repos.
 - A school-submission PDF of the syllabus, when asked for: `_tools/docx/syllabus_to_docx.py` in the
