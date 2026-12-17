@@ -8,6 +8,13 @@ Pre-semester prep for Spring 2027. Sections as in `AGENTS.md`, "How prep works".
 - The grade scale is LAAR 61400's graduate scale, without D grades, while 4th and 5th-year BArch
   students may enroll. Kept as LAAR 61400 has it; raise with the department if it matters.
 - The course has no card on `zihao-site/teaching/index.html`; add one when it is confirmed in the catalog.
+- Should a Part II tool include an AI feature (2026-12-17)? Proposed: optional. Every student answers in
+  one sentence whether the tool needs a model while it runs, and why. A tool that calls one follows three
+  rules: the key stays out of the repo and the page, the key has a spending limit, and the public site
+  works without a key, from saved example answers or the visitor's own key. In the code of 13 ARCH 540
+  finals, 5 show no model call, 1 shows AI advice generated beforehand, 2 ask visitors for their own key,
+  3 read a key on the student's own machine, 1 publishes a demo with saved answers, and 1 supplies a
+  capped Cloudflare proxy (`skills/ek-chat/PROXY.md` in clcabana/pocket-charrette).
 
 ## Decided
 - Part I, one way of working with an agent per week: First Session · Context through Folders ·
